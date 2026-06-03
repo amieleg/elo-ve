@@ -1,0 +1,5 @@
+@import "tailwindcss";
+
+.testClass {
+  color:blue;
+}
